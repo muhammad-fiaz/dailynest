@@ -10,7 +10,9 @@ import react from "@astrojs/react";
 import { loadEnv } from "vite";
 import pagefind from "astro-pagefind";
 import rehypeShiftHeading from "rehype-shift-heading";
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 const { RUN_KEYSTATIC } = loadEnv(import.meta.env.MODE, process.cwd(), "");
 
 const integrations = [mdx(), sitemap(), pagefind()];
