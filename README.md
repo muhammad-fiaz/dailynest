@@ -1,34 +1,31 @@
-<h1 align="center">DailyNest 📰</h1>
+# DailyNest
 
 <div align="center">
 
-[![License](https://img.shields.io/github/license/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/blob/main/LICENSE)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-green)](https://github.com/DailyNest/dailynest.github.io)
-[![GitHub issues](https://img.shields.io/github/issues/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/issues)
-[![GitHub pull requests](https://img.shields.io/github/issues-pr/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/pulls)
-[![GitHub stars](https://img.shields.io/github/stars/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/network)
-[![GitHub contributors](https://img.shields.io/github/contributors/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/graphs/contributors)
-[![HitCount](https://hits.dwyl.com/dailynest/dailynestgithubio.svg?style=flat-square)](http://hits.dwyl.com/dailynest/dailynestgithubio)
+[![License](https://img.shields.io/github/license/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/blob/main/LICENSE)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-green)](https://github.com/muhammad-fiaz/dailynest)
+[![GitHub issues](https://img.shields.io/github/issues/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/issues)
+[![GitHub pull requests](https://img.shields.io/github/issues-pr/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/pulls)
+[![GitHub stars](https://img.shields.io/github/stars/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/network)
+[![GitHub contributors](https://img.shields.io/github/contributors/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/graphs/contributors)
 
 </div>
 
-A tech tutorials and news site built with Astro, focused on clear, readable content and a fast, accessible experience.
+A technology tutorials and news website built with Astro, focused on clear, readable content and a fast, accessible experience.
 
-> **ℹ️ Info**  
-> DailyNest is an open-source community project; contributions and bug reports are welcome.
+> [!NOTE]
+> DailyNest is an open-source community project. Contributions and bug reports are welcome.
 
-> Note: This Project is in Active Development
+## Installation
 
-
-## 🚀 Installation
-
-Follow the steps below to set up and run the project locally:
+Follow these steps to set up and run the project locally.
 
 ### Clone the repository
 
 ```bash
-git clone https://github.com/DailyNest/dailynest.github.io.git
+git clone https://github.com/muhammad-fiaz/dailynest.git
+cd dailynest
 ```
 
 ### Install dependencies
@@ -46,18 +43,16 @@ bun dev
 ### Running Keystatic CMS
 
 1. Rename `.env.example` to `.env`.
-
 2. Set `RUN_KEYSTATIC=true`.
-
 3. Start the development server:
 
 ```bash
-   bun dev
+bun dev
 ```
 
 4. Open `http://localhost:4321/keystatic` in your browser.
 
-## ✨ Features
+## Features
 
 ### Implemented Features
 
@@ -70,27 +65,27 @@ bun dev
 - RSS Feed
 - Sitemap
 - Dark Mode
-- SEO Optimization (~)
+- SEO Optimization
 - Open Graph Image Generation
 
-## 💻 Technologies
+## Technologies
 
-This project leverages cutting-edge web technologies:
+This project uses modern web technologies:
 
-- [Astro V5](https://astro.build) - Modern static site builder
-- [KeyStatic](https://keystatic.com) - Headless content-management system
+- [Astro](https://astro.build) - Static site builder
+- [Keystatic](https://keystatic.com) - Headless content management system
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework
-- [DaisyUI](https://daisyui.com/) - Tailwind CSS component library
-- [TypeScript](https://typescriptlang.org) - Typed JavaScript
+- [DaisyUI](https://daisyui.com) - Tailwind CSS component library
+- [TypeScript](https://www.typescriptlang.org) - Typed JavaScript
 - [MDX](https://mdxjs.com) - Markdown with JSX support
-- [Bun V1.2.10](https://bun.sh) - Fast JavaScript runtime
+- [Bun](https://bun.sh) - JavaScript runtime
 - [Vercel](https://vercel.com) - Deployment platform
 - [HugeIcons](https://hugeicons.com) - Icon library
 
-## 🤝 Contributing
+## Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/DailyNest/dailynest.github.io/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/muhammad-fiaz/dailynest/issues).
 
-## 📄 License
+## License
 
-This project is licensed under the Apache License 2.0. See `LICENSE.md` for details.
+This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
