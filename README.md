@@ -9,7 +9,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/network)
 [![GitHub contributors](https://img.shields.io/github/contributors/DailyNest/dailynest.github.io)](https://github.com/DailyNest/dailynest.github.io/graphs/contributors)
-[![Website](https://img.shields.io/badge/Website-dailynest.github.io-blue)](https://dailynest.github.io/)
 [![HitCount](https://hits.dwyl.com/dailynest/dailynestgithubio.svg?style=flat-square)](http://hits.dwyl.com/dailynest/dailynestgithubio)
 
 </div>
