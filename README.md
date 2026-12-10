@@ -87,12 +87,6 @@ This project leverages cutting-edge web technologies:
 - [Vercel](https://vercel.com) - Deployment platform
 - [HugeIcons](https://hugeicons.com) - Icon library
 
-## Contributors
-
-<a href="https://github.com/DailyNest/dailynest.github.io/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=DailyNest/dailynest.github.io" />
-</a>
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/DailyNest/dailynest.github.io/issues).
