@@ -1,6 +1,7 @@
-# DailyNest
 
 <div align="center">
+  
+# DailyNest
 
 [![License](https://img.shields.io/github/license/muhammad-fiaz/dailynest)](https://github.com/muhammad-fiaz/dailynest/blob/main/LICENSE)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-green)](https://github.com/muhammad-fiaz/dailynest)
